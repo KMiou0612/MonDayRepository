@@ -1,52 +1,52 @@
-#pragma once
+ï»¿#pragma once
 #include <array>
 
 namespace Config
 {
-	//ƒJ[ƒh‚ÌÝ’è
-	//ƒJ[ƒh‚Ì–¼‘O
+	//ã‚«ãƒ¼ãƒ‰ã®è¨­å®š
+	//
 	constexpr int ACE_RANK = 1;
 	constexpr int JACK_RANK = 11;
 	constexpr int QUEEN_RANK = 12;
 	constexpr int KING_RANK = 13;
 
-	//ƒJ[ƒh‚ÌÅ¬’l
+	//ï¿½Jï¿½[ï¿½hï¿½ÌÅï¿½ï¿½l
 	constexpr int CARD_RANK_MIN = 1;
-	//ƒJ[ƒh‚ÌÅ‘å’l
+	//ï¿½Jï¿½[ï¿½hï¿½ÌÅ‘ï¿½l
 	constexpr int CARD_RANK_MAX = 13;
 
-	//A‚Ìƒ|ƒCƒ“ƒg
+	//Aï¿½Ìƒ|ï¿½Cï¿½ï¿½ï¿½g
 	constexpr int ACE_POINT_ONE = 1;
 	constexpr int ACE_POINT_ELEVEN = 11;
 
-	//J,Q,K‚ÌŒ©‚½–Úã‚Ì”’l
+	//J,Q,Kï¿½ÌŒï¿½ï¿½ï¿½ï¿½Úï¿½Ìï¿½ï¿½l
 	constexpr int FACE_CARD_POINT = 10;
 
-	//ŽRŽD‚ÌÝ’è
-	//SUIT@=@ƒJ[ƒh‚Ìƒ}[ƒN
+	//å±±æœ­ã®è¨­å®š
+	//SUITã€€ï¼ã€€ãƒžãƒ¼ã‚¯
 	constexpr int SUIT_COUNT = 4;
-	//ˆê‚Â‚Ìƒ}[ƒN“–‚½‚è‚Ì–‡”
+	//ï¿½ï¿½Â‚Ìƒ}ï¿½[ï¿½Nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ì–ï¿½ï¿½ï¿½
 	constexpr int CARD_COUNT_PER_SUIT = 13;
-	//ƒJ[ƒh‚Ì‘”
+	//ï¿½Jï¿½[ï¿½hï¿½Ì‘ï¿½ï¿½ï¿½
 	constexpr int DECK_SIZE = SUIT_COUNT * CARD_COUNT_PER_SUIT;
 
-	//ƒ}[ƒN‚Ì–¼‘O
+	//ãƒžãƒ¼ã‚¯ã®åå‰
 	inline constexpr std::array<const char*, SUIT_COUNT>
-		_SUIT_NAME =
+		SUIT_NAME =
 	{
-		"ƒn[ƒg","ƒ_ƒCƒ„","ƒNƒ‰ƒu","ƒXƒy[ƒh"
+		"ï¿½nï¿½[ï¿½g","ï¿½_ï¿½Cï¿½ï¿½","ï¿½Nï¿½ï¿½ï¿½u","ï¿½Xï¿½yï¿½[ï¿½h"
 	};
 
-	//ƒQ[ƒ€Ý’è
-	//Å‰‚Éˆø‚­ƒJ[ƒh‚Ì–‡”
+	//ã‚²ãƒ¼ãƒ è¨­å®š
+	//ï¿½Åï¿½ï¿½Éˆï¿½ï¿½ï¿½ï¿½Jï¿½[ï¿½hï¿½Ì–ï¿½ï¿½ï¿½
 	constexpr int INITTAL_HAND_COUNT = 2;
-	//ƒuƒ‰ƒbƒNƒWƒƒƒbƒN‚Ì”’l
+	//ï¿½uï¿½ï¿½ï¿½bï¿½Nï¿½Wï¿½ï¿½ï¿½bï¿½Nï¿½Ìï¿½ï¿½l
 	constexpr int BLACKJACK_POINT = 21;
 
-	//ƒfƒB[ƒ‰[‚ÌƒJ[ƒh‚ðˆø‚­ðŒ”’l
+	//ãƒ‡ã‚£ãƒ¼ãƒ©ãƒ¼ã®ã‚«ãƒ¼ãƒ‰ã‚’å¼•ãæ¡ä»¶æ•°å€¤
 	constexpr int DEALER_DRAW_LIMIT = 16;
 
-	//ƒvƒŒƒCƒ„[‚Ì“ü—Í
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å…¥åŠ›
 	constexpr int CHOICE_HIT = 1;
 	constexpr int CHOICE_STAND = 0;
 }

@@ -1,13 +1,13 @@
 #pragma once
-#include <iostream>
+#include <vector>
+#include <memory>
+class Card;
 class Player
 {
 private:
-	int playerPoint;
+	std::vector<std::unique_ptr<Card>> hands;
 public:
-	Player(int cardPoint);
-	
-	int PlayerChoice();
-
-	void ShowCards();
+	void AddCard(std::unique_ptr<Card> card);
+	void Displaycards() const;
+	int GetTotalPoint()const;
 };
