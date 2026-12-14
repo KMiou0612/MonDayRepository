@@ -1,52 +1,64 @@
-ï»¿#pragma once
+#pragma once
 #include <array>
 
 namespace Config
 {
-	//ã‚«ãƒ¼ãƒ‰ã®è¨­å®š
-	//
+	//ƒJ[ƒh‚ÌÝ’è
+	//A,J,Q,KŽ©‘Ì‚Ì”Žš
 	constexpr int ACE_RANK = 1;
 	constexpr int JACK_RANK = 11;
 	constexpr int QUEEN_RANK = 12;
 	constexpr int KING_RANK = 13;
 
-	//ï¿½Jï¿½[ï¿½hï¿½ÌÅï¿½ï¿½l
+	//ƒJ[ƒh‚ÌÅ¬’l
 	constexpr int CARD_RANK_MIN = 1;
-	//ï¿½Jï¿½[ï¿½hï¿½ÌÅ‘ï¿½l
+	//ƒJ[ƒh‚ÌÅ‘å’l
 	constexpr int CARD_RANK_MAX = 13;
 
-	//Aï¿½Ìƒ|ï¿½Cï¿½ï¿½ï¿½g
+	//ƒG[ƒX‚Ìƒ|ƒCƒ“ƒg
 	constexpr int ACE_POINT_ONE = 1;
 	constexpr int ACE_POINT_ELEVEN = 11;
 
-	//J,Q,Kï¿½ÌŒï¿½ï¿½ï¿½ï¿½Úï¿½Ìï¿½ï¿½l
+	//J,Q,K‚Ìƒ|ƒCƒ“ƒg”
 	constexpr int FACE_CARD_POINT = 10;
 
-	//å±±æœ­ã®è¨­å®š
-	//SUITã€€ï¼ã€€ãƒžãƒ¼ã‚¯
+	//ŽRŽD‚ÌÝ’è
+	//SUIT@@ƒ}[ƒN
 	constexpr int SUIT_COUNT = 4;
-	//ï¿½ï¿½Â‚Ìƒ}ï¿½[ï¿½Nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ì–ï¿½ï¿½ï¿½
+	//ˆê‚Â‚Ìƒ}[ƒN‚ ‚½‚è‚Ì”Žš‚Ì”
 	constexpr int CARD_COUNT_PER_SUIT = 13;
-	//ï¿½Jï¿½[ï¿½hï¿½Ì‘ï¿½ï¿½ï¿½
+	//ŽRŽD‚Ì‘”
 	constexpr int DECK_SIZE = SUIT_COUNT * CARD_COUNT_PER_SUIT;
 
-	//ãƒžãƒ¼ã‚¯ã®åå‰
+	//ƒ}[ƒN‚Ì–¼‘O
 	inline constexpr std::array<const char*, SUIT_COUNT>
 		SUIT_NAME =
 	{
-		"ï¿½nï¿½[ï¿½g","ï¿½_ï¿½Cï¿½ï¿½","ï¿½Nï¿½ï¿½ï¿½u","ï¿½Xï¿½yï¿½[ï¿½h"
+		"ƒn[ƒg","ƒ_ƒCƒ„","ƒNƒ‰ƒu","ƒXƒy[ƒh"
 	};
 
-	//ã‚²ãƒ¼ãƒ è¨­å®š
-	//ï¿½Åï¿½ï¿½Éˆï¿½ï¿½ï¿½ï¿½Jï¿½[ï¿½hï¿½Ì–ï¿½ï¿½ï¿½
+	//ƒQ[ƒ€Ý’è
+	//Å‰‚Éˆø‚­ƒJ[ƒh‚Ì–‡”
 	constexpr int INITTAL_HAND_COUNT = 2;
-	//ï¿½uï¿½ï¿½ï¿½bï¿½Nï¿½Wï¿½ï¿½ï¿½bï¿½Nï¿½Ìï¿½ï¿½l
+	//ƒuƒ‰ƒbƒNƒWƒƒƒbƒN‚Ì“_”
 	constexpr int BLACKJACK_POINT = 21;
 
-	//ãƒ‡ã‚£ãƒ¼ãƒ©ãƒ¼ã®ã‚«ãƒ¼ãƒ‰ã‚’å¼•ãæ¡ä»¶æ•°å€¤
+	//ƒfƒB[ƒ‰[‚ÌƒJ[ƒh‚ðˆø‚­ðŒ”’l
 	constexpr int DEALER_DRAW_LIMIT = 16;
 
-	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å…¥åŠ›
+	//ƒvƒŒƒCƒ„[‚Ì“ü—Í
+	//HITˆø‚­
 	constexpr int CHOICE_HIT = 1;
+	//STANSD=ˆø‚©‚È‚¢
 	constexpr int CHOICE_STAND = 0;
+
+	//ƒ`ƒbƒv‚Æ‚»‚ÌŒðŠ·
+	//Å‰‚ÉŽ‚Á‚Ä‚¢‚éƒ`ƒbƒv‚Ì–‡”
+	constexpr int INITTAL_TIP_COUNT = 20;
+	//•’Ê‚ÌŸ—˜‚ÌŽž‚ÉŠl“¾‚Å‚«‚éƒ`ƒbƒv‚Ì”{—¦
+	constexpr int NORMAL_WIN_REWARD = 2;
+	//ƒuƒ‰ƒbƒNƒWƒƒƒbƒN‚ÌŽž‚É“¾‚ç‚ê‚éƒ`ƒbƒv‚Ì”{—¦
+	constexpr double BLACKJACK_WIN_REWARD = 2.5;
+	//ƒQ[ƒ€‚ªI—¹‚·‚éƒ`ƒbƒv‚Ì–‡”
+	constexpr int GAME_END_TIP_COUNT = 0;
 }

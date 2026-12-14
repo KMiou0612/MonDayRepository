@@ -4,6 +4,11 @@
 
 #include <iostream>
 #include <utility>
+void Player::TipCount(int tip) const
+{
+	
+}
+
 void Player::AddCard(std::unique_ptr<Card> card)
 {
 	if (card == nullptr)
@@ -12,7 +17,42 @@ void Player::AddCard(std::unique_ptr<Card> card)
 	}
 	hands.push_back(std::move(card));
 }
-void Player::Displaycards() const
+void Player::DisplayCards() const
 {
-	std::count << 
+	std::cout << "プレイヤーの手札" << std::endl;
+
+	for (const auto& card : hands)
+	{
+		card->Display();
+	}
+
+	std::cout << "合計点数: " << GetTotalPoint() << std::endl;
+}
+
+int Player::GetTotalPoint() const
+{
+	int total = 0;
+	int aceCount = 0;
+	for (const auto& card : hands)
+	{
+		total += card->GetPoint();
+		if (card->GetIsAce())
+		{
+			aceCount++;
+		}
+
+	}
+
+	while (aceCount > 0 && total + (Config::ACE_POINT_ELEVEN - Config::ACE_POINT_ONE)
+		<= Config::BLACKJACK_POINT)
+	{
+		total += Config::ACE_POINT_ELEVEN - Config::ACE_POINT_ONE;
+		aceCount--;
+	}
+	return total;
+}
+
+int Player::GetTotalTip() const
+{
+	return haveTip;
 }
