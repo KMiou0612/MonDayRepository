@@ -54,7 +54,7 @@ namespace Config
 
 	//チップとその交換
 	//最初に持っているチップの枚数
-	constexpr int INITTAL_TIP_COUNT = 20;
+	constexpr int INITTAL_CHIP_COUNT = 20;
 	//普通の勝利の時に獲得できるチップの倍率
 	constexpr int NORMAL_WIN_REWARD = 2;
 	//ブラックジャックの時に得られるチップの倍率
